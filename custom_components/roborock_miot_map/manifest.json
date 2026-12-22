@@ -1,0 +1,21 @@
+{
+  "domain": "roborock_miot_map",
+  "name": "Roborock S5 Max – Carte via Xiaomi Miot",
+  "version": "1.0.1",
+  "after_dependencies": [
+    "xiaomi_miot"
+  ],
+  "documentation": "https://github.com/Turiko313/HA-Roborock-Carte",
+  "iot_class": "cloud_polling",
+  "codeowners": [
+    "@Turiko313"
+  ],
+  "requirements": [
+    "pillow",
+    "pybase64",
+    "python-miio",
+    "requests",
+    "pycryptodome"
+  ],
+  "issue_tracker": "https://github.com/Turiko313/HA-Roborock-Carte/issues"
+}
